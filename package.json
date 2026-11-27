@@ -1,0 +1,16 @@
+{
+  "name": "fernanda-secreta",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "db:setup": "node --env-file-if-exists=.env.local scripts/setup-db.mjs"
+  },
+  "dependencies": {
+    "next": "16.2.10",
+    "pg": "8.22.0",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  }
+}
