@@ -31,16 +31,6 @@ main {
   pointer-events: none;
   overflow: hidden;
 }
-.circulos circle {
-  animation: flotar 8s ease-in-out infinite alternate;
-}
-@keyframes flotar {
-  from { transform: translate(-0.45rem, -0.55rem); }
-  to { transform: translate(0.45rem, 0.55rem); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .circulos circle { animation: none; }
-}
 .solo-lectores {
   position: absolute;
   width: 1px;
